@@ -1,0 +1,3 @@
+[submodule "NylonWeb"]
+	path = NylonWeb
+	url = git@github.com:FastLinkingAI/NylonWeb.git
